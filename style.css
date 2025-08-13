@@ -2,3 +2,111 @@ html {
   height: 100%;
   width: 100%;
 }
+
+/* Insert fonts */
+.font-lexend {
+  font-family: 'Lexend Giga', sans-serif;
+}
+
+.font-jockey {
+  font-family: 'Jockey One', sans-serif;
+}
+
+.font-opensans {
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Apply fonts */
+.navbar-brand {
+  font-family: 'Lexend Giga', sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #0A0908;
+}
+
+.navbar-nav {
+  font-family: 'Lexend Giga', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #0A0908;
+}
+
+.headingIntro,
+.headingRow2,
+.headingRow0,
+.container h4 {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 45px;
+  font-weight: 600;
+  color: #0A0908;
+}
+
+.bioPic p,
+.skills,
+.caption {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: #0A0908;
+}
+
+.container p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #0A0908;
+}
+
+/* Layout */
+.navbar {
+  background-color: #C3D898;
+}
+
+.HRLINE {
+  background-color: #C3D898;
+}
+
+.custom-img {
+  max-width: 225px;
+  max-height: 225px;
+  width: auto;
+  height: auto;
+}
+
+/* Dark mode button */
+.toggle-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+}
+
+.toggle-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Changing colors with dark mode */
+.dark-mode {
+  background-color: #0A0908;
+  color: white;
+}
+
+.dark-mode .navbar {
+  background-color: #49111C;
+}
+
+.dark-mode .navbar-brand,
+.dark-mode .navbar-nav .nav-link,
+.dark-mode .headingIntro,
+.dark-mode .headingRow2,
+.dark-mode .headingRow0,
+.dark-mode .bioPic p,
+.dark-mode .skills,
+.dark-mode .container h4,
+.dark-mode .container p,
+.dark-mode .caption {
+  color: white;
+}
